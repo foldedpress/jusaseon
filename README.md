@@ -1,4 +1,4 @@
-# 주사선체 Jusaseon 1.000
+# 주사선체 Jusaseon 1.001
 
 ![주사선체](images/og.png)
 
@@ -12,15 +12,18 @@
 
 [Jusaseon.zip](https://github.com/foldedpress/jusaseon/releases/latest/download/Jusaseon.zip): TTF, 웹용 WOFF2, 라이선스 전문
 
-1.000은 0.600을 처음 공개한 뒤 획 굵기를 고르게 맞추고(0.700) 이어 세 차례(0.800, 0.900, 1.000) 더 고친 판입니다. 그래도 지금까지는 맥의 크롬 브라우저에서만 확인했습니다. 종이에 찍어 보거나 인디자인, 일러스트레이터, 윈도에서 써 보지는 못했습니다.
+맥의 크롬 브라우저와 인디자인 2027에서 확인했습니다. 종이에 찍어 보거나 일러스트레이터, 포토샵, 윈도에서 써 보지는 못했습니다.
 
-## 1.000에서 바뀐 내용
+## 1.001에서 바뀐 내용
 
-- 성긴 글자를 굵게 하는 단계를 늘렸고, ㅜ, ㅠ의 밑보를 세 줄로 했습니다.
-- 글자 안쪽이 넓게 열린 자리에서는 잔상 꼬리를 4.5칸까지 끌게 했습니다.
-- 글자 사이 짙기 편차 11.9%에서 8.7%로
+- 세로쓰기에 맞춰 괄호, 줄표, 말줄임표, 따옴표, 쉼표, 마침표를 따로 준비했습니다.
+- 글자 모양과 가로 폭, 커닝은 1.000과 같습니다.
 
-폭비는 완성형 2,350자에서 잰 획 굵기의 5%와 95% 사이 비율이고, 짙기 편차는 글자마다 먹이 차지하는 넓이의 편차입니다. 둘 다 작을수록 고릅니다. 전체 기록은 [FONTLOG](FONTLOG.txt)에 있습니다.
+전체 기록은 [FONTLOG](FONTLOG.txt)에 있습니다.
+
+## 1.000을 받으셨다면
+
+인디자인을 끄고 앞 판의 파일을 새 파일로 바꿔 설치해 주세요. 이미 짜 둔 문서도 그대로 열립니다. 가로로 짠 글은 글자와 줄이 제자리에 있고, 세로로 짠 글은 부호와 글자 사이가 달라지니 줄 길이를 한번 살펴봐 주세요.
 
 ## 견본
 
@@ -73,7 +76,7 @@ Hangul written with the scanlines of a cathode-ray tube. Every line fades into a
 
 - All 11,172 modern Hangul syllables, Latin with European accents, Greek, figures, punctuation and symbols: 12,322 characters
 - Style: Regular
-- 1.000 comes after three rounds of revision since the first release (0.600), but so far it has been checked only in Chrome on macOS, not in print, InDesign, Illustrator or Windows.
+- 1.001 adds forms for vertical setting. Letterforms, widths and kerning are the same as 1.000. Checked in Chrome and InDesign 2027 on macOS, not in print, Illustrator, Photoshop or Windows.
 - Free for commercial use under the SIL Open Font License 1.1
 
 This font was made with AI. Claude was used for the drawing scripts, font production, checks, web page and this document. Han Haram set the direction, chose between versions and pointed out what to fix. No image-generation AI was used.

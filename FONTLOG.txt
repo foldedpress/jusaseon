@@ -4,7 +4,7 @@ FONTLOG for 주사선체 (Jusaseon)
 브라운관의 주사선으로 그은 글꼴
 Hangul written with the scanlines of a cathode-ray tube. Every line fades into a thin tail on the right, and the line weight shifts slightly to keep the text colour even.
 
-Version 1.000, 2026-12-21
+Version 1.001, 2026-12-26
 License: SIL Open Font License 1.1 (OFL.txt)
 
 AI
@@ -15,6 +15,12 @@ No image-generation AI was used.
 
 ChangeLog / 바뀐 내용
 ---------------------
+2026-12-26 (Version 1.001)
+- 세로쓰기에 맞춰 괄호, 줄표, 말줄임표, 따옴표, 쉼표, 마침표를 따로 준비했습니다.
+- 글자 모양과 가로 폭, 커닝은 1.000과 같습니다.
+- 맥의 크롬 브라우저와 인디자인 2027에서 확인했습니다. 종이에 찍어 보거나 일러스트레이터, 포토샵, 윈도에서 써 보지는 못했습니다.
+  Adds forms for vertical setting. Letterforms, widths and kerning are unchanged.
+
 2026-12-21 (Version 1.000)
 - 성긴 글자를 굵게 하는 단계를 늘렸고, ㅜ, ㅠ의 밑보를 세 줄로 했습니다.
 - 글자 안쪽이 넓게 열린 자리에서는 잔상 꼬리를 4.5칸까지 끌게 했습니다.
