@@ -1,4 +1,4 @@
-# 주사선체 Jusaseon 1.001
+# 주사선체 Jusaseon 1.100
 
 ![주사선체](images/og.png)
 
@@ -14,16 +14,20 @@
 
 맥의 크롬 브라우저와 인디자인 2027에서 확인했습니다. 종이에 찍어 보거나 일러스트레이터, 포토샵, 윈도에서 써 보지는 못했습니다.
 
-## 1.001에서 바뀐 내용
+## 1.100에서 바뀐 내용
 
-- 세로쓰기에 맞춰 괄호, 줄표, 말줄임표, 따옴표, 쉼표, 마침표를 따로 준비했습니다.
-- 글자 모양과 가로 폭, 커닝은 1.000과 같습니다.
+- 글자마다 짙기를 고르게 맞췄습니다. 유난히 밝거나 어두워 보이는 글자가 없도록 줄의 굵기와 길이를 글자마다 다시 정했습니다. 자주 쓰는 한글 2,350자의 짙기 편차는 6.6%에서 1.3%로 줄었습니다.
+- 받침이 달라도 같은 닿자는 키와 굵기가 같아 보이게 했습니다. 발, 밤, 벌, 별의 ㅂ이 그렇습니다.
+- 글자 폭은 1.001과 같고, 커닝은 새 모양에 맞춰 다시 쟀습니다.
+- 글자마다 줄을 따로 그리면서 파일이 커졌습니다. 웹용 WOFF2는 163KB에서 483KB가 됐습니다.
 
 전체 기록은 [FONTLOG](FONTLOG.txt)에 있습니다.
 
-## 1.000을 받으셨다면
+## 앞 판을 받으셨다면
 
-인디자인을 끄고 앞 판의 파일을 새 파일로 바꿔 설치해 주세요. 이미 짜 둔 문서도 그대로 열립니다. 가로로 짠 글은 글자와 줄이 제자리에 있고, 세로로 짠 글은 부호와 글자 사이가 달라지니 줄 길이를 한번 살펴봐 주세요.
+인디자인을 끄고 앞 판의 파일을 새 파일로 바꿔 설치해 주세요. 이미 짜 둔 문서도 그대로 열립니다. 글자 폭은 그대로지만 커닝이 달라져 줄 길이가 조금 바뀔 수 있습니다. 앞 판으로 짠 글을 인디자인에서 새 판으로 열어 보니 1% 안쪽이었습니다. 마무리한 문서라면 줄이 바뀐 곳이 없는지 한번 살펴봐 주세요.
+
+1.000에서 바로 넘어오셨다면, 세로로 짠 글은 부호와 글자 사이도 달라지니 함께 살펴봐 주세요.
 
 ## 견본
 
@@ -76,7 +80,7 @@ Hangul written with the scanlines of a cathode-ray tube. Every line fades into a
 
 - All 11,172 modern Hangul syllables, Latin with European accents, Greek, figures, punctuation and symbols: 12,322 characters
 - Style: Regular
-- 1.001 adds forms for vertical setting. Letterforms, widths and kerning are the same as 1.000. Checked in Chrome and InDesign 2027 on macOS, not in print, Illustrator, Photoshop or Windows.
+- 1.100 evens out the text colour: line weights and lengths are set per syllable, and the same initial consonant keeps its height and weight whatever the final. Advance widths are the same as 1.001; kerning was measured again, so line lengths may change slightly. Files are larger because every syllable now has its own lines (WOFF2 163 KB to 483 KB). Checked in Chrome and InDesign 2027 on macOS, not in print, Illustrator, Photoshop or Windows.
 - Free for commercial use under the SIL Open Font License 1.1
 
 This font was made with AI. Claude was used for the drawing scripts, font production, checks, web page and this document. Han Haram set the direction, chose between versions and pointed out what to fix. No image-generation AI was used.
